@@ -1,0 +1,1 @@
+[Libro {idLibro = "p12", titulo = "pk2", nombrePrestamista = "padka b", prestamo = 2025-08-17 00:34:30.7180963 UTC, fechaDevolucion = 2025-08-24 00:34:30.7180963 UTC, devolucion = Nothing}]
